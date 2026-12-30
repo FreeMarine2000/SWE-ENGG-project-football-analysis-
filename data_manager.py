@@ -30,8 +30,8 @@ from pathlib import Path
 # ════════════════════════════════════════════════════════════════
 # ⚙ DEVELOPER CREDENTIALS — replace with your own
 # ════════════════════════════════════════════════════════════════
-KAGGLE_USERNAME = "rehan132334"
-KAGGLE_KEY      = "KGAT_b824aabc25afc3e45978d5b866887ab2"
+KAGGLE_USERNAME = "your_kaggle_username"
+KAGGLE_KEY      = "your_kaggle_api_key"
 
 # Kaggle dataset to use
 KAGGLE_DATASET  = "aleespinosa/soccer-match-event-dataset"
